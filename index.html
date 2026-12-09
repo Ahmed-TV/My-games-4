@@ -4,9 +4,9 @@ body{background:#4A2C0A;overflow-x:hidden !important;max-width:100vw !important;
 h1{color:#FFE066;text-align:center;font-size:42px;margin:10px 0 2px}
 h2{color:#FF8C00;text-align:center;font-size:28px;margin-bottom:14px}
 .grid{display:flex;flex-direction:column;gap:14px;align-items:center;max-width:100%;overflow-x:hidden}
-.game-card{background:#7A3B12;border:3px solid #FFD700;border-radius:28px;height:230px !important;padding-left:6px !important;padding-right:6px !important;padding-top:8px !important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding-top:18px;padding-bottom:22px;text-decoration:none;padding:8px 6px; width:88% !important; max-width:340px !important; margin:0 auto !important;box-shadow:0 0 0 2px #FF8C00,0 0 22px rgba(255,215,0,.7)}
+.game-card{background:#7A3B12;border:3px solid #FFD700;border-radius:28px;height:auto !important;min-height:260px;padding-left:6px !important;padding-right:6px !important;padding-top:8px !important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding-top:18px;padding-bottom:22px;text-decoration:none;padding:8px 6px; width:88% !important; max-width:340px !important; margin:0 auto !important;box-shadow:0 0 0 2px #FF8C00,0 0 22px rgba(255,215,0,.7)}
 .game-card:nth-child(4n+1){background:#7A3B12} .game-card:nth-child(4n+2){background:#8B5A00} .game-card:nth-child(4n+3){background:#A0522D} .game-card:nth-child(4n){background:#6B3A0A}
-.game-thumb{font-size:52px !important;line-height:1;text-align:center;display:flex;flex-wrap:wrap !important;justify-content:center;align-items:center;gap:2px;white-space:normal !important; flex-wrap:wrap !important;max-width:100%;}
+.game-thumb{font-size:44px !important;line-height:1;text-align:center;display:flex;flex-wrap:wrap !important;justify-content:center;align-items:center;gap:2px;white-space:normal !important; flex-wrap:wrap !important;max-width:100%;}
 .game-thumb img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #FFD700}
 .game-card h3{color:#FFE9A8;font-size:30px;font-weight:900;text-align:center;line-height:1.2}
 .game-card p{background:#FFD700;color:#4A2C0A;font-size:18px;font-weight:700;text-align:center;padding:7px 12px;border-radius:14px;line-height:1.3}
@@ -33,10 +33,23 @@ h2{color:#FF8C00;text-align:center;font-size:28px;margin-bottom:14px}
 
 
 
-.game-card::before{content:"";position:absolute;top:8px;bottom:8px;left:6px;width:16px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:8px 8px 4px 4px;box-shadow:0 0 8px rgba(255,215,0,.6)}
-.game-card::after{content:"";position:absolute;top:8px;bottom:8px;right:6px;width:16px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:8px 8px 4px 4px;box-shadow:0 0 8px rgba(255,215,0,.6)}
-.game-card{position:relative;padding-left:30px !important;padding-right:30px !important}
-</style></head><body oncontextmenu="return false"><div id="splash"><img class="biglogo" src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'"><h1>Ahmed TV</h1><h2>أحمد عبدالعزيز</h2><h3>مرحبا بك فى</h3><h4>بنك الألعاب</h4></div><script>setTimeout(function(){var s=document.getElementById('splash');if(s) s.style.display='none'},3000);</script><div class="phara-strip">𓂀 𓆣 𓋹 𓅓 𓇋 𓆑 𓀀 𓁛</div><div class="pyramid-wrap"><div style="font-size:32px;color:#FFD700">𓋹 𓆣 𓂀 𓆣 𓋹</div><div style="font-size:32px;line-height:1">𓇋 𓅓 𓀀 𓁛 𓋹</div><div style="font-size:28px;color:#FFD700">𓆣 𓂀 𓆣</div><div style="text-align:center;padding:14px 10px 10px"><img src="banner.png" style="width:100%;max-width:420px;display:block;margin:0 auto 10px;border-radius:20px;border:3px solid #FFD700;"><h1 style="color:#FFE066;font-size:48px;line-height:1;margin:0">Ahmed TV</h1><h2 style="color:#FFE9A8;font-size:34px;line-height:1.2;margin:6px 0">أحمد عبدالعزيز</h2><h3 style="color:#FF8C00;font-size:30px;line-height:1.2;margin:0">مرحبا بك فى بنك الألعاب</h3><div class="eye" style="color:#FFD700;font-size:36px">𓂀 𓂀 𓂀</div></div></div><div class="phara-strip">𓂀 𓆣 𓋹 𓅓 𓇋 𓆑 𓀀 𓁛</div><div class="grid"><a class="game-card" href="games/flags/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="game-thumb">🌍🌎🌏</div><h3>خمن علم الدولة</h3><p>اعرف الدول من أعلامها</p></a>
+
+
+.game-card{position:relative;padding-left:6px !important;padding-right:6px !important}
+
+body::before{content:"𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀";position:fixed;top:0;bottom:0;left:0;width:30px;background:#4A2C0A;color:#FFD700;font-size:20px;line-height:1.6;text-align:center;padding-top:0;z-index:1;white-space:pre}
+body::after{content:"𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀";position:fixed;top:0;bottom:0;right:0;width:30px;background:#4A2C0A;color:#FFD700;font-size:20px;line-height:1.6;text-align:center;padding-top:0;z-index:1;white-space:pre}
+.grid{position:relative;z-index:2}
+
+.game-card::before{content:"";position:absolute;top:10px;bottom:10px;left:-20px;width:14px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
+.game-card::after{content:"";position:absolute;top:10px;bottom:10px;right:-20px;width:14px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
+.game-card{position:relative;overflow:visible}
+
+.banner-wrap{position:relative;padding-left:26px;padding-right:26px}
+.banner-wrap::before{content:"";position:absolute;top:6px;bottom:6px;left:4px;width:14px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
+.banner-wrap::after{content:"";position:absolute;top:6px;bottom:6px;right:4px;width:14px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
+.phara-sep{text-align:center;color:#FFD700;font-size:16px;letter-spacing:6px;margin:2px 0}
+</style></head><body oncontextmenu="return false"><div id="splash"><img class="biglogo" src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'"><h1>Ahmed TV</h1><h2>أحمد عبدالعزيز</h2><h3>مرحبا بك فى</h3><h4>بنك الألعاب</h4></div><script>setTimeout(function(){var s=document.getElementById('splash');if(s) s.style.display='none'},3000);</script><div class="phara-strip">𓂀 𓆣 𓋹 𓅓 𓇋 𓆑 𓀀 𓁛</div><div class="pyramid-wrap"><div style="font-size:32px;color:#FFD700">𓋹 𓆣 𓂀 𓆣 𓋹</div><div style="font-size:32px;line-height:1">𓇋 𓅓 𓀀 𓁛 𓋹</div><div style="font-size:28px;color:#FFD700">𓆣 𓂀 𓆣</div><div class="banner-wrap" style="text-align:center;padding:14px 10px 10px"><img src="banner.png" style="width:100%;max-width:420px;display:block;margin:0 auto 10px;border-radius:20px;border:3px solid #FFD700;"><h1 style="color:#FFE066;font-size:48px;line-height:1;margin:0">Ahmed TV</h1><h2 style="color:#FFE9A8;font-size:34px;line-height:1.2;margin:6px 0">أحمد عبدالعزيز</h2><h3 style="color:#FF8C00;font-size:30px;line-height:1.2;margin:0">مرحبا بك فى بنك الألعاب</h3><div class="eye" style="color:#FFD700;font-size:36px">𓂀 𓂀 𓂀</div></div></div><div class="phara-strip">𓂀 𓆣 𓋹 𓅓 𓇋 𓆑 𓀀 𓁛</div><div class="grid"><a class="game-card" href="games/flags/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="game-thumb">🌍🌎🌏</div><h3>خمن علم الدولة</h3><p>اعرف الدول من أعلامها</p></a>
 <a class="game-card" href="games/city/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="game-thumb">🏬🏘️🏙️🏢</div><h3>بناء المدينة</h3><p>انت العمدة! ابني 6 مباني وكبر مدينتك!</p></a>
 <a class="game-card" href="games/saher/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="game-thumb">🧙🪄🎩</div><h3>لعبة الساحر</h3><p>الأرنب مستخبي في أنهي قبعة؟ ركز وخمن صح!</p></a>
 <a class="game-card" href="games/sky-flags/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="game-thumb">🇪🇬🇺🇸🇧🇷🇫🇷🇩🇪🇬🇧🇮🇹🇰🇷</div><h3>أعلام من السماء</h3><p>اضغط على الأعلام بسرعة!</p></a>
@@ -185,4 +198,18 @@ function playVoice(){try{a1.play().then(function(){a1.onended=function(){a2.play
 playVoice();
 document.addEventListener('click',function(){playVoice();},{once:true});
 document.addEventListener('touchstart',function(){playVoice();},{once:true});
-</script></body></html>
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var cards=document.querySelectorAll('.game-card');
+  cards.forEach(function(c,i){
+    if(i>0){
+      var sep=document.createElement('div');
+      sep.className='phara-sep';
+      sep.textContent='𓂀 𓆣 𓋹  𓅓  𓋹 𓆣 𓂀';
+      c.parentNode.insertBefore(sep,c);
+    }
+  });
+});
+</script>
+</body></html>
